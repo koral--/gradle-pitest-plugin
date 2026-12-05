@@ -64,7 +64,7 @@ dependencies {
 
     funcTestAgp9Implementation "com.android.tools.build:gradle:$agp9Version"
     //Needed by the Kotlin Multiplatform case, newer than the one brought by AGP (https://kotlinlang.org/docs/gradle-configure-project.html)
-    funcTestAgp9RuntimeOnly 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21'
+    funcTestAgp9RuntimeOnly 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0'
 }
 
 tasks.register('funcTest', Test) {
