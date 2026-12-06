@@ -129,7 +129,7 @@ class Agp9FunctionalSpec extends AbstractPitestFunctionalSpec {
                         androidHostTest {
                             dependencies {
                                 implementation 'junit:junit:4.13.2'
-                                implementation 'org.jetbrains.kotlin:kotlin-test-junit:2.4.21'
+                                implementation 'org.jetbrains.kotlin:kotlin-test-junit:2.5.0'
                             }
                         }
                     }
