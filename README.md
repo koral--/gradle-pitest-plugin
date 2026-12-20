@@ -1,4 +1,6 @@
 # Experimental Gradle plugin for PIT Mutation Testing in Android projects
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/koral--?style=flat&label=Sponsor)](https://github.com/sponsors/koral--)
+
 This is a fork of [gradle-pitest-plugin](https://github.com/szpak/gradle-pitest-plugin)
 which supports Android gradle projects.
 
@@ -138,6 +140,10 @@ Pitest verbose logs may list exceptions like `ExceptionInitializerError`.
 The fastest solution is to set `android.testOptions.unitTests.returnDefaultValues = true`.
 See [Local unit testing documentation](https://developer.android.com/training/testing/unit-testing/local-unit-tests.html#error-not-mocked)
 to see other consequences of this change.
+
+# Support
+
+gradle-pitest-plugin for Android is maintained in my spare time. If you find it useful and want to support ongoing maintenance, you can do so via [GitHub Sponsors](https://github.com/sponsors/koral--).
 
 # Releasing
 
